@@ -1,0 +1,85 @@
+/dist
+README.md
+# ---------------------------------------------------------------------------
+# OS and editor junk
+# ---------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*~
+*.swp
+*.swo
+
+# ---------------------------------------------------------------------------
+# IDEs and local tooling
+# ---------------------------------------------------------------------------
+# JetBrains (PyCharm / Android Studio) local project state
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# ---------------------------------------------------------------------------
+# Python (original starter environment)
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Android / Gradle build output and local configuration
+# ---------------------------------------------------------------------------
+.gradle/
+.kotlin/
+build/
+captures/
+.cxx/
+.externalNativeBuild/
+.navigation/
+local.properties
+*.hprof
+
+# ---------------------------------------------------------------------------
+# Signing keys, credentials, and local environment overrides (never commit)
+# ---------------------------------------------------------------------------
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# Intentionally tracked (do NOT ignore):
+#   dist/                        release and debug APKs + SHA-256 checksums
+#   android/gradlew, gradlew.bat Gradle wrapper scripts
+#   android/gradle/wrapper/      Gradle wrapper jar and properties
+#   android/app/src/test/        unit/Robolectric/Compose tests
+# ---------------------------------------------------------------------------

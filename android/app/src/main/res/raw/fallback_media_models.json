@@ -1,0 +1,417 @@
+[
+    {
+        "id":  "gpt-image-2.5-sunburst",
+        "name":  "GPT Image 2.5 Sunburst",
+        "kind":  "IMAGE",
+        "description":  "Image model for prompt-driven generation, editing, and visual design workflows",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text",
+                               "image/jpeg",
+                               "image/png",
+                               "image/webp"
+                           ],
+        "outputMimeTypes":  [
+                                "image/png",
+                                "image/jpeg",
+                                "image/webp"
+                            ],
+        "priceLabel":  "$1.00 / image",
+        "supportsImageInput":  true,
+        "maxReferenceImages":  16
+    },
+    {
+        "id":  "gemini-nano-banana-2.1",
+        "name":  "Nano Banana 2.1",
+        "kind":  "IMAGE",
+        "description":  "Image model for prompt-driven generation, multi-turn editing, and visual design workflows",
+        "baseUrl":  "https://opencode.ai/inference/google/v1beta",
+        "inputMimeTypes":  [
+                               "text",
+                               "image/png",
+                               "image/jpeg",
+                               "image/webp",
+                               "image/heic",
+                               "image/heif",
+                               "video/mp4",
+                               "video/mpeg",
+                               "video/mov",
+                               "video/avi",
+                               "video/x-flv",
+                               "video/mpg",
+                               "video/webm",
+                               "video/wmv",
+                               "video/3gpp",
+                               "application/pdf"
+                           ],
+        "outputMimeTypes":  [
+                                "text",
+                                "image/png",
+                                "image/jpeg"
+                            ],
+        "priceLabel":  "$30.00 / 1M image tokens",
+        "supportsImageInput":  true,
+        "maxReferenceImages":  10
+    },
+    {
+        "id":  "grok-imagine-image-2.0",
+        "name":  "Grok Imagine Image 2.0",
+        "kind":  "IMAGE",
+        "description":  "Image model for prompt-driven generation, editing, and visual design workflows",
+        "baseUrl":  "https://opencode.ai/inference/xai/v1",
+        "inputMimeTypes":  [
+                               "text",
+                               "image/jpeg",
+                               "image/png",
+                               "image/webp"
+                           ],
+        "outputMimeTypes":  [
+                                "image/jpeg",
+                                "image/png"
+                            ],
+        "priceLabel":  "$0.04 / image",
+        "supportsImageInput":  true,
+        "maxReferenceImages":  5
+    },
+    {
+        "id":  "gpt-transcribe",
+        "name":  "GPT-Transcribe",
+        "kind":  "TRANSCRIPTION",
+        "description":  "High-accuracy speech-to-text model for audio files and committed Realtime turns",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text",
+                               "audio/flac",
+                               "audio/mpeg",
+                               "audio/mp4",
+                               "audio/ogg",
+                               "audio/wav",
+                               "audio/webm",
+                               "audio/pcm",
+                               "audio/pcmu",
+                               "audio/pcma"
+                           ],
+        "outputMimeTypes":  [
+                                "text"
+                            ],
+        "priceLabel":  "$0.0045 / min",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "grok-voice-transcribe-2.0",
+        "name":  "Grok Voice Transcribe 2.0",
+        "kind":  "TRANSCRIPTION",
+        "description":  "Speech-to-text model with word-level timestamps, speaker diarization, multichannel audio, and streaming",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "audio/wav",
+                               "audio/mpeg",
+                               "audio/ogg",
+                               "audio/flac",
+                               "audio/aac",
+                               "audio/mp4"
+                           ],
+        "outputMimeTypes":  [
+                                "text"
+                            ],
+        "priceLabel":  "$0.0017 / min",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "gemini-nano-banana-3",
+        "name":  "Nano Banana 3",
+        "kind":  "IMAGE",
+        "description":  "Image model for generation and editing with native transparency, layer decomposition, object segmentation, and up to 8K output",
+        "baseUrl":  "https://opencode.ai/inference/google/v1beta",
+        "inputMimeTypes":  [
+                               "text",
+                               "image/png",
+                               "image/jpeg",
+                               "image/webp",
+                               "image/heic",
+                               "image/heif",
+                               "video/mp4",
+                               "video/mpeg",
+                               "video/mov",
+                               "video/avi",
+                               "video/x-flv",
+                               "video/mpg",
+                               "video/webm",
+                               "video/wmv",
+                               "video/3gpp"
+                           ],
+        "outputMimeTypes":  [
+                                "text",
+                                "image/png",
+                                "image/jpeg",
+                                "image/svg+xml"
+                            ],
+        "priceLabel":  "$30.00 / 1M image tokens",
+        "supportsImageInput":  true,
+        "maxReferenceImages":  10
+    },
+    {
+        "id":  "seedream-5.5",
+        "name":  "Seedream 5.5",
+        "kind":  "IMAGE",
+        "description":  "Image generation and multi-turn editing model with native RGBA output and layer decomposition",
+        "baseUrl":  "https://opencode.ai/inference/openrouter/api/v1",
+        "inputMimeTypes":  [
+                               "text",
+                               "image/jpeg",
+                               "image/png",
+                               "image/webp",
+                               "image/bmp",
+                               "image/tiff",
+                               "image/gif",
+                               "image/heic",
+                               "image/heif"
+                           ],
+        "outputMimeTypes":  [
+                                "image/png",
+                                "image/jpeg"
+                            ],
+        "priceLabel":  "$0.02 / image",
+        "supportsImageInput":  true,
+        "maxReferenceImages":  10
+    },
+    {
+        "id":  "grok-voice-tts-1.0",
+        "name":  "Grok Voice TTS 1.0",
+        "kind":  "SPEECH",
+        "description":  "Convert text into spoken audio with a single API call. The API supports a rich set of expressive voices, inline speech tags for fine-grained delivery control, and output formats from high-fidelity MP3 to telephony-optimized Î¼-law.",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text"
+                           ],
+        "outputMimeTypes":  [
+                                "audio/mpeg",
+                                "audio/wav",
+                                "audio/pcm"
+                            ],
+        "priceLabel":  "$15.00 / 1M chars",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "sonic-3",
+        "name":  "Sonic 3",
+        "kind":  "SPEECH",
+        "description":  "Real-time text-to-speech model in 42 languages with volume, speed and emotion controls",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text"
+                           ],
+        "outputMimeTypes":  [
+                                "audio/mpeg",
+                                "audio/wav"
+                            ],
+        "priceLabel":  "$65.00 / 1M chars",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "kokoro-82m",
+        "name":  "Kokoro 82M",
+        "kind":  "SPEECH",
+        "description":  "Lightweight open text-to-speech model",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text"
+                           ],
+        "outputMimeTypes":  [
+                                "audio/mpeg",
+                                "audio/pcm"
+                            ],
+        "priceLabel":  "$0.99 / 1M chars",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "gemini-3.8-flash-tts",
+        "name":  "Gemini 3.8 Flash TTS",
+        "kind":  "SPEECH",
+        "description":  "Flagship text-to-speech model for expressive, studio-grade voices and long-form multi-speaker audio",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text"
+                           ],
+        "outputMimeTypes":  [
+                                "audio/pcm",
+                                "audio/wav"
+                            ],
+        "priceLabel":  "Token-priced",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "gemini-3.8-flash-lite-tts",
+        "name":  "Gemini 3.8 Flash Lite TTS",
+        "kind":  "SPEECH",
+        "description":  "Fast, cost-efficient text-to-speech model for high-volume narration and voice agent pipelines",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text"
+                           ],
+        "outputMimeTypes":  [
+                                "audio/pcm",
+                                "audio/wav"
+                            ],
+        "priceLabel":  "Token-priced",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "voxtral-tts-3",
+        "name":  "Voxtral TTS 3",
+        "kind":  "SPEECH",
+        "description":  "Multilingual text-to-speech model with zero-shot and professional voice cloning and streaming",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text"
+                           ],
+        "outputMimeTypes":  [
+                                "audio/pcm",
+                                "audio/wav",
+                                "audio/mpeg",
+                                "audio/flac",
+                                "audio/opus"
+                            ],
+        "priceLabel":  "$13.00 / 1M chars",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "gemini-transcribe-1",
+        "name":  "Gemini Transcribe 1",
+        "kind":  "TRANSCRIPTION",
+        "description":  "Speech-to-text model for recordings up to 8 hours with word-level timestamps, speaker diarization, custom vocabulary, and Smart transcription",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "audio/wav",
+                               "audio/mp3",
+                               "audio/aiff",
+                               "audio/aac",
+                               "audio/ogg",
+                               "audio/flac",
+                               "audio/mpeg",
+                               "audio/m4a",
+                               "audio/l16",
+                               "audio/opus",
+                               "audio/alaw",
+                               "audio/mulaw",
+                               "audio/webm"
+                           ],
+        "outputMimeTypes":  [
+                                "text"
+                            ],
+        "priceLabel":  "Token-priced",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "voxtral-mini-transcribe-3",
+        "name":  "Voxtral Mini Transcribe 3",
+        "kind":  "TRANSCRIPTION",
+        "description":  "Speech-to-text model with transcription, diarization and timestamps at a low price point",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "audio/wav",
+                               "audio/mpeg",
+                               "audio/flac",
+                               "audio/ogg",
+                               "audio/webm"
+                           ],
+        "outputMimeTypes":  [
+                                "text"
+                            ],
+        "priceLabel":  "$0.0035 / min",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "voxtral-small-transcribe-3",
+        "name":  "Voxtral Small Transcribe 3",
+        "kind":  "TRANSCRIPTION",
+        "description":  "Mistral\u0027s flagship speech-to-text model for transcription, diarization and timestamps",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "audio/wav",
+                               "audio/mpeg",
+                               "audio/flac",
+                               "audio/ogg",
+                               "audio/webm"
+                           ],
+        "outputMimeTypes":  [
+                                "text"
+                            ],
+        "priceLabel":  "$0.004 / min",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "whisper-large-v3",
+        "name":  "Whisper 3 Large",
+        "kind":  "TRANSCRIPTION",
+        "description":  "Open Whisper checkpoint for robust multilingual transcription and captioning",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "audio/flac",
+                               "audio/mpeg",
+                               "audio/mp4",
+                               "audio/ogg",
+                               "audio/wav",
+                               "audio/webm"
+                           ],
+        "outputMimeTypes":  [
+                                "text"
+                            ],
+        "priceLabel":  "$0.00045 / min",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "whisper-large-v3-turbo",
+        "name":  "Whisper Large v3 Turbo",
+        "kind":  "TRANSCRIPTION",
+        "description":  "Speech transcription model for accurate audio-to-text and captioning workflows",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "audio/flac",
+                               "audio/mpeg",
+                               "audio/mp4",
+                               "audio/ogg",
+                               "audio/wav",
+                               "audio/webm"
+                           ],
+        "outputMimeTypes":  [
+                                "text"
+                            ],
+        "priceLabel":  "$0.0002 / min",
+        "supportsImageInput":  false,
+        "maxReferenceImages":  0
+    },
+    {
+        "id":  "muse-image-2.0",
+        "name":  "Muse Image 2",
+        "kind":  "IMAGE",
+        "description":  "Image generation and editing model with clean lettering that combines up to 10 input images",
+        "baseUrl":  "https://opencode.ai/inference/openai/v1",
+        "inputMimeTypes":  [
+                               "text",
+                               "image/png",
+                               "image/jpeg",
+                               "image/webp"
+                           ],
+        "outputMimeTypes":  [
+                                "image/webp",
+                                "image/png",
+                                "image/jpeg"
+                            ],
+        "priceLabel":  "$0.01 / image",
+        "supportsImageInput":  true,
+        "maxReferenceImages":  16
+    }
+]
